@@ -24,6 +24,8 @@ public class VcApplyReqDto {
     @NotNull(message = DESC_VALID_NULL)
     private String publicKey;
 
+    private String signAlgo;
+
     @NotNull(message = DESC_VALID_NULL)
     @Size(min = 1, message= DESC_VALID_BYTE)
     private byte[] sign;
